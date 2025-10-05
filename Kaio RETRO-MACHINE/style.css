@@ -1,0 +1,109 @@
+/* === Reset básico === */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Consolas", "Courier New", monospace;
+}
+
+/* === Corpo === */
+body {
+    background-image: url(backgorund\ body.png);
+    color: #00ff66;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* === Container principal === */
+#div_conteudo {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 20px;
+    flex-wrap: wrap; /* se a tela for menor, quebra para linha de baixo */
+    max-width: 1200px;
+}
+
+/* === Título principal === */
+h1 {
+    width: 100%;
+    text-align: center;
+    margin-bottom: 30px;
+    color: #00ff66;
+    font-size: 2em;
+    border-bottom: 1px solid #00ff66;
+    padding-bottom: 10px;
+}
+
+/* === Caixas dos conversores === */
+#div_conteudo > div {
+    background-color: #0a0a0a;
+    border: 1px solid #00ff66;
+    border-radius: 4px;
+    width: 250px;      /* largura fixa */
+    height: 350px;     /* altura padronizada */
+    padding: 20px;
+    box-shadow: 0 0 10px rgba(0, 255, 102, 0.2);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+/* === Cabeçalhos internos === */
+h3 {
+    margin-bottom: 8px;
+    color: #00ff66;
+    font-size: 1em;
+}
+
+p {
+    margin-top: 10px;
+    font-weight: bold;
+    color: #00ff66;
+}
+
+/* === Inputs === */
+input {
+    background-color: #000;
+    color: #00ff66;
+    border: 1px solid #00ff66;
+    border-radius: 3px;
+    padding: 8px;
+    width: 100%;
+    outline: none;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+/* === Botões === */
+button {
+    background-color: #000;
+    color: #00ff66;
+    border: 1px solid #00ff66;
+    border-radius: 3px;
+    padding: 8px;
+    width: 100%;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #00ff66;
+    color: #000;
+}
+
+/* === Resultados === */
+#div_conteudo div div {
+    background-color: #000;
+    border: 1px solid rgba(0, 255, 102, 0.3);
+    border-radius: 3px;
+    padding: 6px;
+    margin-bottom: 6px;
+    color: #00ff66;
+    min-height: 25px;
+    text-align: center;
+}
+

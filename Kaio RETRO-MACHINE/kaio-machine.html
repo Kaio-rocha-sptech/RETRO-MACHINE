@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Kaio Machine</title>
+</head>
+<body>
+
+    <div id="div_conteudo">
+        <h1>Kaio Machine</h1>
+        <!-- Conversor Decimal -->
+        <div id="div_decimal">
+            <h3>> DECIMAL:</h3>
+            <input id="ipt_decimal" type="text" placeholder="Ex: 123">
+
+            <button onclick="ConverterDecimal()">Converter Decimal</button>
+
+
+            <p>Octal:</p>
+            <div id="div_decimal_octal"></div>
+
+            <p>Hexadecimal:</p>
+            <div id="div_decimal_hexadecimal"></div>
+
+            <p>Binário:</p>
+            <div id="div_decimal_binario"></div>
+        </div>
+
+        <!-- Conversor Binário -->
+        <div id="div_binario">
+            <h3>> BINARIO:</h3>
+            <input id="ipt_binario" type="text" placeholder="Ex: 0101010">
+
+            <button onclick="ConverterBinario()">Converter Binário</button>
+
+            <p>Decimal:</p>
+            <div id="div_binario_decimal"></div>
+
+            <p>Octal:</p>
+            <div id="div_binario_octal"></div>
+
+            <p>Hexadecimal:</p>
+            <div id="div_binario_hexadecimal"></div>
+        </div>
+
+        <!-- Conversor Octal -->
+        <div id="div_octal">
+            <h3>> OCTAL:</h3>
+            <input id="ipt_octal" type="text" placeholder="Ex: 7">
+
+            <button onclick="ConverterOctal()">Converter Octal</button>
+
+            <p>Decimal:</p>
+            <div id="div_octal_decimal"></div>
+
+            <p>Binário:</p>
+            <div id="div_octal_binario"></div>
+
+            <p>Hexadecimal:</p>
+            <div id="div_octal_hexadecimal"></div>
+        </div>
+
+        <!-- Conversor Hexadecimal -->
+        <div id="div_hexadecimal">
+            <h3>> HEXADECIMAL:</h3>
+            <input id="ipt_hexadecimal" type="text" placeholder="Ex: 1F">
+
+            <button onclick="ConverterHexadecimal()">Converter Hexadecimal</button>
+
+            <p>Decimal:</p>
+            <div id="div_hexadecimal_decimal"></div>
+
+            <p>Binário:</p>
+            <div id="div_hexadecimal_binario"></div>
+
+            <p>Octal:</p>
+            <div id="div_hexadecimal_octal"></div>
+        </div>
+    </div>
+</body>
+</html>
+ <script>
+        // --- Converter Decimal ---
+        function ConverterDecimal() {
+            var decimal = Number(ipt_decimal.value);
+
+            div_decimal_octal.innerHTML = decimal.toString(8);
+            div_decimal_hexadecimal.innerHTML = decimal.toString(16).toUpperCase();
+            div_decimal_binario.innerHTML = decimal.toString(2);
+        }
+
+        // --- Converter Binário ---
+        function ConverterBinario() {
+            var binario = ipt_binario.value;
+            var decimal = parseInt(binario, 2);
+
+            div_binario_decimal.innerHTML = decimal.toString(10);
+            div_binario_octal.innerHTML = decimal.toString(8);
+            div_binario_hexadecimal.innerHTML = decimal.toString(16).toUpperCase();
+        }
+
+        // --- Converter Octal ---
+        function ConverterOctal() {
+            var octal = ipt_octal.value;
+            var decimal = parseInt(octal, 8);
+
+            div_octal_decimal.innerHTML = decimal.toString(10);
+            div_octal_binario.innerHTML = decimal.toString(2);
+            div_octal_hexadecimal.innerHTML = decimal.toString(16).toUpperCase();
+        }
+
+        // --- Converter Hexadecimal ---
+        function ConverterHexadecimal() {
+            var hexadecimal = ipt_hexadecimal.value;
+            var decimal = parseInt(hexadecimal, 16);
+
+            div_hexadecimal_decimal.innerHTML = decimal.toString(10);
+            div_hexadecimal_binario.innerHTML = decimal.toString(2);
+            div_hexadecimal_octal.innerHTML = decimal.toString(8);
+        }
+    </script>
